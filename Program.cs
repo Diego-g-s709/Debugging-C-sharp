@@ -113,7 +113,7 @@ void ToonOverzichtSoftwareMetPrijs()
 
 Moederbord KiesMoederbord()
 {
-    ToonKeuzeTitel("processor");
+    ToonKeuzeTitel("moederbord");
 
     List<Moederbord> moederborden = FileOperations.FilterMoederborden();
 

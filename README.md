@@ -20,7 +20,7 @@ Bijvoorbeeld `Program.cs:20` (Het woord opgove aangepast naar opgave)
 8. Program.cs:118 - FileOperations.FilterProcessoren veranderd naar FileOperations.FilterMoederborden
 9. Software.cs:29 - naam = Naam verwisselt naar Naam = naam
 10. Program.cs:96 - accesoires verwisselt naar accessoires
-
+11. Program.cs:116 - woordje processor verwisselt met moederbord
 
 
 voorbeeld. Program.cs:20 - Het woord opgove aangepast naar opgave
