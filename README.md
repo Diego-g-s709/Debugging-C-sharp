@@ -3,12 +3,14 @@
 Deze applicatie bevat de startcode voor een opdracht onder het OPO IT Challenges 1.
 
 ## Studenten
-- John Doe (r0987654)
-- Jef Doe (r0987653)
+- Diego Gutiérrez Suarez (r0935064)
+- Nathan Verholen (r1045025)
 
 ## Opgeloste fouten
 Maak hier een lijst van de fouten die je opgelost hebt. Noteer bij elke fout het bestand en de regelnummer (ongeveer is goed) waar je een aanpassing hebt gedaan. 
 Bijvoorbeeld `Program.cs:20` (Het woord opgove aangepast naar opgave)
+
+1. 'Toetsenbotd.cs:27' (prijs en heeftrgbverlichting van plaats verwisselt met elkaar)
 
 0. Program.cs:20 - Het woord opgove aangepast naar opgave
 

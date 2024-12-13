@@ -24,7 +24,7 @@ namespace ComputerWinkel.Models
         }
 
         public Toetsenbord(string merk, string model, bool isDraadloos, bool heeftRgbverlichting, double prijs, string layout, bool isMechanisch)
-            : base(merk, model, isDraadloos, prijs, heeftRgbverlichting)
+            : base(merk, model, isDraadloos, heeftRgbverlichting , prijs)
         {
             Layout = layout;
             IsMechanisch = isMechanisch;
