@@ -135,7 +135,7 @@ namespace ComputerWinkel.Models
                 while (!reader.EndOfStream)
                 {
                     string[] accessoireGegevens = reader.ReadLine().Split(';');
-                    accessoireGegevens = reader.ReadLine().Split(';');
+                    //accessoireGegevens = reader.ReadLine().Split(';');
                     Accessoire accessoire = null;
 
                     string accessoireType = accessoireGegevens[0];
