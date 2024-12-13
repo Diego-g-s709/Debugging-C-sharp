@@ -151,7 +151,6 @@ namespace ComputerWinkel.Models
                         case "muis":
                             int aantalInstellingen = int.Parse(accessoireGegevens[6]);
                             int maxDpi = int.Parse(accessoireGegevens[7]);
-                            string watDoetDitHier = accessoireGegevens[8];
 
                             accessoire = new Muis(merk, model, isDraadloos, heeftRgbverlichting, prijs, aantalInstellingen, maxDpi);
                             break;

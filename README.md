@@ -10,8 +10,12 @@ Deze applicatie bevat de startcode voor een opdracht onder het OPO IT Challenges
 Maak hier een lijst van de fouten die je opgelost hebt. Noteer bij elke fout het bestand en de regelnummer (ongeveer is goed) waar je een aanpassing hebt gedaan. 
 Bijvoorbeeld `Program.cs:20` (Het woord opgove aangepast naar opgave)
 
-1. 'Toetsenbotd.cs:27' (prijs en heeftrgbverlichting van plaats verwisselt met elkaar)
-
+1. Toetsenbotd.cs:27 - prijs en heeftrgbverlichting van plaats verwisselt met elkaar
+2. Aankoop.cs:58/59 - totale prijs verwisselt naar += prijs inplaats van =
+3. Accessoire.cs:40 - if value > 0 verwisselt naar if value < 0
+4. FileOperations.cs:154 - string watDoetDitHier verwijderd
+5. Muis.cs:27 - in de base model en merk met elkaar verwisselt van plek
+6. Onderdeel.cs:15 Prijs veranderd naar _prijs
 0. Program.cs:20 - Het woord opgove aangepast naar opgave
 
 

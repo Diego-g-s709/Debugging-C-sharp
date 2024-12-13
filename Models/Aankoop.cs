@@ -55,8 +55,8 @@ namespace ComputerWinkel.Models
         public double BerekenTotalePrijs()
         {
             double totalePrijs = Pc.TotaalPrijs();
-            Accessoires.ForEach(a => totalePrijs = a.Prijs);
-            Software.ForEach(s => totalePrijs = s.Prijs);
+            Accessoires.ForEach(a => totalePrijs += a.Prijs);
+            Software.ForEach(s => totalePrijs += s.Prijs);
             return totalePrijs;
         }
     }
