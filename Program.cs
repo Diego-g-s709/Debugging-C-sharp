@@ -1,7 +1,7 @@
 ﻿//Hoofdprogramma
 ToonTitel("PC Samenstellen");
 
-Aankoop aankoop = null;
+Aankoop aankoop = new Aankoop();
 aankoop.Pc = new Pc();
 
 while (!aankoop.Pc.PcIsCompleet())
