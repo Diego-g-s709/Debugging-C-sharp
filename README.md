@@ -21,6 +21,7 @@ Bijvoorbeeld `Program.cs:20` (Het woord opgove aangepast naar opgave)
 9. Software.cs:29 - naam = Naam verwisselt naar Naam = naam
 10. Program.cs:96 - accesoires verwisselt naar accessoires
 11. Program.cs:116 - woordje processor verwisselt met moederbord
+12. ComputerWinkel.csproj:5 - net6.0 verwisselt naar net8.0
 
 
 voorbeeld. Program.cs:20 - Het woord opgove aangepast naar opgave
