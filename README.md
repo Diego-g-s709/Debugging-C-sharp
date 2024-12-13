@@ -16,6 +16,9 @@ Bijvoorbeeld `Program.cs:20` (Het woord opgove aangepast naar opgave)
 4. FileOperations.cs:154 - string watDoetDitHier verwijderd
 5. Muis.cs:27 - in de base model en merk met elkaar verwisselt van plek
 6. Onderdeel.cs:15 Prijs veranderd naar _prijs
+7. processor.cs:53 in public processor alle properties verandend van bijvoorbeeld. _merk naar Merk etc.
+8. Program.cs:118 - FileOperations.FilterProcessoren veranderd naar FileOperations.FilterMoederborden
+9. Software.cs:29 - naam = Naam verwisselt naar Naam = naam
 0. Program.cs:20 - Het woord opgove aangepast naar opgave
 
 

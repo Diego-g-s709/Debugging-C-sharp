@@ -1,5 +1,5 @@
 ﻿//Hoofdprogramma
-ToonTitle("PC Samenstellen");
+ToonTitel("PC Samenstellen");
 
 Aankoop aankoop = null;
 aankoop.Pc = new Pc();
@@ -115,7 +115,7 @@ Moederbord KiesMoederbord()
 {
     ToonKeuzeTitel("processor");
 
-    List<Moederbord> moederborden = FileOperations.FilterProcessoren();
+    List<Moederbord> moederborden = FileOperations.FilterMoederborden();
 
     for (int i = 0; i < moederborden.Count; i++)
         Console.WriteLine($"{i + 1}. {moederborden[i]}");
