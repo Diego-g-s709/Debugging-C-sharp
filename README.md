@@ -19,7 +19,11 @@ Bijvoorbeeld `Program.cs:20` (Het woord opgove aangepast naar opgave)
 7. processor.cs:53 in public processor alle properties verandend van bijvoorbeeld. _merk naar Merk etc.
 8. Program.cs:118 - FileOperations.FilterProcessoren veranderd naar FileOperations.FilterMoederborden
 9. Software.cs:29 - naam = Naam verwisselt naar Naam = naam
-0. Program.cs:20 - Het woord opgove aangepast naar opgave
+10. Program.cs:96 - accesoires verwisselt naar accessoires
+
+
+
+voorbeeld. Program.cs:20 - Het woord opgove aangepast naar opgave
 
 
 ## Screenshots

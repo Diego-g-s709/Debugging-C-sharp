@@ -93,7 +93,7 @@ void ToonOverzichtAccessoiresMetPrijs()
         prijsAccessoires += item.Prijs;
         Console.WriteLine(item);
     }
-    Console.WriteLine($"Prijs accesoires: {prijsAccessoires:N2}");
+    Console.WriteLine($"Prijs accessoires: {prijsAccessoires:N2}");
     Console.WriteLine();
 }
 
