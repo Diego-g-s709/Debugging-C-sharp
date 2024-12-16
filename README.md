@@ -24,6 +24,7 @@ Bijvoorbeeld `Program.cs:20` (Het woord opgove aangepast naar opgave)
 12. ComputerWinkel.csproj:5 - net6.0 verwisselt naar net8.0
 13. Program.cs:4 - null verwisselt met new Aankoop();
 14. FileOperations:138 - code was dubbel en heb deze code in commentaar gezet
+15. Program.cs:223 - methode aanpassen?
 
 
 voorbeeld. Program.cs:20 - Het woord opgove aangepast naar opgave

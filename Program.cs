@@ -228,7 +228,7 @@ int VraagKeuzeMetMaximum(int maximum)
     {
         Console.Write("Uw keuze: ");
         invoer = Console.ReadLine();
-    } while (!int.TryParse(invoer, out keuze) || (keuze < 1 && keuze > maximum));
+    } while (!int.TryParse(invoer, out keuze) || (keuze >= 1 && keuze <= maximum));
     return keuze;
 }
 
