@@ -28,6 +28,8 @@ Bijvoorbeeld `Program.cs:20` (Het woord opgove aangepast naar opgave)
 16. Program.CS:216 -  Console.WriteLine($"{i + 1}. {softwareLijst[i + 1]}"); verwisselt naar  Console.WriteLine($"{i + 1}. {softwareLijst[i + 1]}");
 17. Aankoop.cs:37 - Software = new List<Software>(); Toegevoegd zodat methode voegsoftwaretoe werkt
 18. Program.cs:80 - console.Readline() toegevoegd
+19. GrafischeKaart.cs:23 - value = _werkgeheugen verwisselt naar _werkgeheugen = value
+20. Geheugen.cs:23 - _moduleGrootte = ModuleGrootte verwisselt naar _moduleGrootte = value
 
 
 voorbeeld. Program.cs:20 - Het woord opgove aangepast naar opgave
