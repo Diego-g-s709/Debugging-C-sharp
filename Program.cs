@@ -36,6 +36,7 @@ while (optieMuis.ToLower() == "ja")
     aankoop.VoegAccessoireToe(muis);
 
     Console.WriteLine();
+    optieMuis = KeuzeOptie("muis");
 }
 
 Console.WriteLine();
@@ -76,6 +77,7 @@ ToonOverzichtSoftwareMetPrijs();
 
 Console.WriteLine();
 Console.WriteLine($"Totale prijs aankoop: {aankoop.BerekenTotalePrijs()}");
+Console.ReadLine();
 
 //Methodes
 void ToonTitel(string titel)
@@ -181,14 +183,13 @@ string KeuzeOptie(string optie)
 Muis KiesMuis()
 {
     ToonKeuzeTitel("muis");
-
     List<Muis> muizen = FileOperations.FilterMuizen();
 
     for (int i = 0; i < muizen.Count; i++)
         Console.WriteLine($"{i + 1}. {muizen[i]}");
 
     Console.WriteLine();
-
+  
     return muizen[VraagKeuzeMetMaximum(muizen.Count) - 1];
 }
 
@@ -213,7 +214,7 @@ Software KiesSoftware()
     List<Software> softwareLijst = FileOperations.LeesSoftware();
 
     for (int i = 0; i < softwareLijst.Count; i++)
-        Console.WriteLine($"{i + 1}. {softwareLijst[i + 1]}");
+        Console.WriteLine($"{i + 1}. {softwareLijst[i]}");
 
     Console.WriteLine();
 

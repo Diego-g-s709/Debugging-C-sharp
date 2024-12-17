@@ -34,6 +34,7 @@ namespace ComputerWinkel.Models
         public Aankoop()
         {
             Accessoires = new List<Accessoire>();
+            Software = new List<Software>();
         }
 
         public void VoegAccessoireToe(Accessoire accessoire)
@@ -46,10 +47,11 @@ namespace ComputerWinkel.Models
 
         public void VoegSoftwareToe(Software software)
         {
+            
             if (software == null)
                 return;
 
-            Software.Add(software);
+           Software.Add(software);
         }
 
         public double BerekenTotalePrijs()
